@@ -1,0 +1,9 @@
+{
+  "base_sha": "7f0be1e0edf15a3f99d09d8a7f9903c7d58264b7",
+  "checker_before": null,
+  "pin": "11adb408ed5b43cc79aca476c6a4cdb1eac663c9",
+  "project_check": "none",
+  "workflows": [
+    ".github/workflows/ci.yml"
+  ]
+}
