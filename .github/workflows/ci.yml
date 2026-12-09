@@ -1,6 +1,16 @@
 name: ci
 on: [push, pull_request]
 jobs:
+  plan-preflight:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Plan preflight
+        run: python3 scripts/plan_preflight.py --all
   test:
     runs-on: windows-latest
     steps:
