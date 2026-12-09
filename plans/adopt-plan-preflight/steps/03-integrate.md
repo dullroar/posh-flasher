@@ -1,6 +1,6 @@
 ---
 id: 03-integrate
-status: pending
+status: done
 depends_on: [02-install]
 touches:
   - .github/workflows/ci.yml
@@ -10,9 +10,9 @@ touches:
 lane: none
 requirements: [R1]
 gate: python3 plans/adopt-plan-preflight/tools/child.py check-integrate
-claimed_by: ""
-claimed_at: ""
-evidence: ""
+claimed_by: claude cli-default
+claimed_at: "2026-12-09T14:28:55Z"
+evidence: gate passed 2026-12-09 (driver-verified)
 ---
 
 # Run the checker in CI
