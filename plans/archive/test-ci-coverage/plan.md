@@ -10,7 +10,7 @@ Reduce repeated parsing, fixture construction and equivalent assertions where th
 
 Default branch `main`. These entries come from the tracked tree. Confirm branch protection, exact checks, timings and the complete local inventory in step 01.
 
-- [.github/workflows/ci.yml](../../.github/workflows/ci.yml) runs on push, pull_request with jobs plan-preflight, test. Entry points include `python3 scripts/plan_preflight.py --all`, `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-Write-LinuxUsb.ps1`.
+- [.github/workflows/ci.yml](../../../.github/workflows/ci.yml) runs on push, pull_request with jobs plan-preflight, test. Entry points include `python3 scripts/plan_preflight.py --all`, `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-Write-LinuxUsb.ps1`.
 
 Time `Test-Write-LinuxUsb.ps1` and the Windows PowerShell parser/lint blocks in `.github/workflows/ci.yml`. Compare fixture and AST setup, and validate script inventory once per test run where compatible. Identify repeated selection and path assertions using mocked devices and command executors.
 
