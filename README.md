@@ -126,3 +126,7 @@ The Linux Mint runs predate the 1.0.0 hardening pass. The Xubuntu row is the fir
 ## License
 
 MIT © Jim Lehmer. See [LICENSE](LICENSE).
+
+## Acknowledgement
+
+Some ideas here were taken from [Ponytail](https://github.com/DietrichGebert/ponytail) with great gratitude.
