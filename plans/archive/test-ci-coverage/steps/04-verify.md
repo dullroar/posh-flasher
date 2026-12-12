@@ -1,13 +1,13 @@
 ---
 id: 04-verify
-status: pending
+status: done
 depends_on: [03-guidance]
 touches:
   - "plans/test-ci-coverage/records/verification.md"
 lane: none
 gate: "test -s plans/test-ci-coverage/records/verification.md && python3 scripts/plan_preflight.py --all && git diff --check"
 requirements: [R4]
-evidence: ""
+evidence: "Three complete paired local Windows analyzer and mock plus Linux preflight gates. All 90 mock assertions, 12 equal supplemental methods and 23 subtests, no skips. Exact hosted plan-preflight and test checked out current candidate and passed. See records/verification.md."
 ---
 
 # Prove coverage and pipeline parity
