@@ -1,13 +1,13 @@
 ---
 id: 01-baseline
-status: pending
+status: done
 depends_on: []
 touches:
   - "plans/test-ci-coverage/records/baseline.md"
 lane: none
 gate: "test -s plans/test-ci-coverage/records/baseline.md && python3 scripts/plan_preflight.py --all"
 requirements: [R1]
-evidence: ""
+evidence: "Exact main bba6adb; Windows 5.1 three stock mock plus full analyzer runs, 90 counted assertions each, Linux preflight and 12 supplemental cases, exact hosted jobs and authenticated rules. See records/baseline.md."
 ---
 
 # Measure the complete current gate
