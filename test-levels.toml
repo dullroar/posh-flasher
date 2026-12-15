@@ -1,0 +1,12 @@
+schema_version = 1
+
+[levels.full]
+commands = [
+  "python3 scripts/plan_preflight.py --all",
+  "python3 tests/test_plan_preflight.py",
+]
+timeout_minutes = 10
+ci_only = [
+  "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\Test-Write-LinuxUsb.ps1",
+  "Invoke-ScriptAnalyzer -Path . -Recurse -Settings .\\PSScriptAnalyzerSettings.psd1",
+]
