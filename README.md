@@ -44,7 +44,12 @@ For automation or a known target:
 .\Write-LinuxUsb.ps1 -ImageFile 'C:\ISO\linux-installer.iso' -WhatIf -ShowHash
 ```
 
-`-WhatIf` validates and displays the source and selected target but opens no raw handles and writes nothing. `-ShowHash` prints the source SHA-256. `-Verify` performs a bounded byte-for-byte read-back check. `-VerifyOnly` compares an existing disk with the image without writing. `-LogPath` appends JSON-lines audit records; `-Verbose` adds a selection/volume/cleanup trace.
+`-WhatIf` validates and displays the source and selected target without opening raw disk handles or locking volumes.
+`-ShowHash` prints the source SHA-256. `-Verify` performs a bounded byte-for-byte read-back check.
+`-VerifyOnly` compares an existing disk with the image. It still locks and dismounts target volumes for the comparison.
+
+Neither `-WhatIf` nor `-VerifyOnly` writes an image to the disk. Both can still append JSON-lines audit records if you supply `-LogPath`.
+The records can include the image path and disk identity. `-Verbose` adds a selection, volume and cleanup trace.
 
 ### Confirmation
 
